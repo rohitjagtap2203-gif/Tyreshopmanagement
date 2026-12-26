@@ -1,0 +1,27 @@
+{
+  "name": "tyre-shop-management",
+  "version": "1.0.0",
+  "description": "Full-stack Tyre Shop Management System",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "build:css": "tailwindcss -i ./src/input.css -o ./server/public/tailwind.css --minify"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4",
+    "tailwindcss": "^3.4.19"
+  },
+  "keywords": [
+    "tyre-shop",
+    "management",
+    "billing"
+  ],
+  "author": "BLACKBOXAI",
+  "license": "MIT"
+}
